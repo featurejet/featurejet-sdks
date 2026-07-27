@@ -1,0 +1,55 @@
+{
+  "name": "@featurejet/sdk",
+  "version": "0.5.0",
+  "description": "Official Node.js and TypeScript SDK for the FeatureJet public developer API.",
+  "license": "MIT",
+  "author": "FeatureJet <hello@featurejet.com>",
+  "homepage": "https://featurejet.com/docs/sdks",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/featurejet/featurejet.git",
+    "directory": "packages/featurejet-sdk-node"
+  },
+  "bugs": {
+    "url": "https://feedback.featurejet.com"
+  },
+  "keywords": [
+    "featurejet",
+    "feedback",
+    "feature-requests",
+    "sdk",
+    "api-client"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "provenance": false
+  },
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "lint": "biome check src tests",
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.0.6",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0",
+    "vitest": "^2.1.1"
+  }
+}
